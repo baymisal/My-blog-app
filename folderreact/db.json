@@ -1,0 +1,40 @@
+{
+  "blogs": [
+    {
+      "id": "7507",
+      "title": "The Future of AI",
+      "description": " Artificial Intelligence is transforming industries, from healthcare to finance. With advancements in deep learning and automation, AI is making human lives easier. But will it replace jobs or create new opportunities? admin edited again edited",
+      "author": "Sarah Johnson"
+    },
+    {
+      "id": "836b",
+      "title": "Traveling on a Budget",
+      "description": "Dreaming of traveling the world but short on cash? Learn the best tips and tricks for budget-friendly adventures, from finding cheap flights to scoring affordable accommodations.",
+      "author": "Alex Roberts"
+    },
+    {
+      "id": "24a2",
+      "title": "Every Developer Should Learn Backend Development",
+      "description": "In today’s tech-driven world, full-stack development is becoming more valuable than ever. While frontend development is crucial for user experience, backend development powers the core functionality of applications. Learning backend technologies like Node.js, Express, and databases (SQL or NoSQL) allows developers to create more dynamic, secure, and scalable applications. Understanding authentication, APIs, and server-side logic provides a comprehensive skill set, making developers more versatile in the job market. Whether you’re a frontend developer looking to expand your knowledge or an aspiring full-stack engineer, backend development is a crucial skill to master.\n\n",
+      "author": "Emily Davis"
+    },
+    {
+      "id": "e1cc",
+      "title": " Best Practices for Scalable Applications",
+      "description": "React has revolutionized frontend development with its component-based architecture and reusability. However, as applications grow, managing state and performance becomes crucial. To build scalable React applications, developers should focus on structuring components efficiently, using React Context API or Redux for state management, and implementing code-splitting for better performance. Optimizing rendering with memoization techniques and using lazy loading can significantly enhance user experience. Additionally, maintaining a clean folder structure and writing modular, reusable components ensures long-term maintainability. By following these best practices, developers can create robust and efficient React applications.\n\n",
+      "author": "James Carter"
+    },
+    {
+      "id": "573d",
+      "title": "title",
+      "description": "desc",
+      "author": "auth"
+    },
+    {
+      "id": "3a81",
+      "title": "ff",
+      "description": "blog integratrtion",
+      "author": "mm"
+    }
+  ]
+}
