@@ -18,4 +18,5 @@ const RoleBlog = myDB.define('RoleBlog', {
     freezeTableName: true
 });
 
+   
 module.exports = RoleBlog;
